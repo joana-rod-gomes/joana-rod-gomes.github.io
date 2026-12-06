@@ -3,47 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f3ec">
+    <meta name="description" content="An Arduino-based feeding bottle prototype with four sensors and bench test results.">
     <title>Smart Baby Bottle | Joana Gomes</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/portfolio.css">
 </head>
 <body>
-    <header>
-        <nav><strong>Joana Gomes</strong><a href="../index.html#projects">Back to selected projects</a></nav>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="shell site-nav case-nav" aria-label="Primary">
+            <a class="wordmark" href="../index.html">
+                <span class="monogram" aria-hidden="true">JG</span>
+                Joana Gomes
+            </a>
+            <a class="nav-external" href="../index.html#projects">Projects <span aria-hidden="true">↗</span></a>
+        </nav>
     </header>
-    <main>
-        <p>Biomedical Engineering · Final-year Erasmus project · February 2026</p>
-        <h1>Smart Baby Bottle</h1>
-        <p>I built a sensor-equipped feeding bottle around an Arduino Nano 33 IoT.
-            It monitors four parameters in real time and shows the readings directly on an OLED display.</p>
-        <figure>
-            <img src="../assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
-                style="width: 100%; max-width: 24rem; height: auto;"
-                alt="Feeding bottle with externally mounted sensors wired to a breadboard">
+
+    <main class="shell case-study" id="main-content" tabindex="-1">
+        <header class="case-heading">
+            <p class="eyebrow">Biomedical instrumentation · Erasmus+ · <time datetime="2026-02">February 2026</time></p>
+            <h1>Smart Baby Bottle</h1>
+            <p class="case-summary">A sensor-equipped feeding bottle prototype that tracks milk temperature, bottle tilt, sucking events and liquid presence in real time.</p>
+            <ul class="project-stack" role="list" aria-label="Technologies and tools">
+                <li>Arduino Nano 33 IoT</li>
+                <li>MCP9808</li>
+                <li>MPU6050</li>
+                <li>Force-sensitive resistor</li>
+                <li>Non-contact liquid sensor</li>
+                <li>OLED</li>
+            </ul>
+        </header>
+
+        <figure class="case-cover">
+            <div class="project-media prototype-media">
+                <img src="../assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
+                    alt="Feeding bottle with externally mounted sensors wired to a breadboard">
+            </div>
             <figcaption>The assembled prototype used for bench testing.</figcaption>
         </figure>
-        <h2>Sensor integration and bench tests</h2>
-        <article>
-            <h3>Milk temperature</h3>
-            <p>I calibrated the externally mounted MCP9808 against a reference thermometer using a linear fit.
-                The tests showed an absolute error of 1.76 °C. External placement and thermal lag
-                were possible sources of the remaining error.</p>
-        </article>
-        <article>
-            <h3>Bottle tilt</h3>
-            <p>I calibrated the MPU6050 and combined its accelerometer and gyroscope readings with a
-                complementary filter. At the 90° reference position, the mean reading was 89.84°.</p>
-        </article>
-        <article>
-            <h3>Sucking events</h3>
-            <p>I smoothed the force-sensitive resistor signal and used a threshold and debounce interval
-                to count compressions. Across five trials of 100 simulated compressions each, the
-                prototype counted 101 events per trial on average, a slight overcount.</p>
-        </article>
-        <article>
-            <h3>Liquid presence</h3>
-            <p>A non-contact sensor detected whether liquid was present at its mounting height.
-                It correctly classified all 100 controlled trials. Sensor placement affected detection.</p>
-        </article>
+
+        <section class="case-section" aria-labelledby="context-title">
+            <h2 id="context-title">Project context</h2>
+            <p>For my final-year Erasmus project, I explored how to capture four measurements from a single feeding bottle and show the readings directly on an OLED display.</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="contribution-title">
+            <h2 id="contribution-title">My contribution</h2>
+            <ul>
+                <li>Assembled the Arduino prototype and integrated the sensors and display.</li>
+                <li>Calibrated the temperature and tilt sensors and combined accelerometer and gyroscope readings with a complementary filter.</li>
+                <li>Used signal smoothing, a threshold and a debounce interval to count simulated sucking events.</li>
+                <li>Bench-tested all four measurements under controlled conditions.</li>
+            </ul>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcome-title">
+            <h2 id="outcome-title">What I delivered</h2>
+            <div>
+                <p>A working prototype with live OLED readouts and bench-test results for each measurement.</p>
+                <div class="case-findings">
+                    <article>
+                        <h3>Milk temperature</h3>
+                        <p>Absolute error of 1.76 °C after linear calibration against a reference thermometer. External sensor placement and thermal lag may have contributed to the error.</p>
+                    </article>
+                    <article>
+                        <h3>Bottle tilt</h3>
+                        <p>Mean reading of 89.84° at the 90° reference position.</p>
+                    </article>
+                    <article>
+                        <h3>Sucking events</h3>
+                        <p>Mean count of 101 events across five trials of 100 simulated compressions each.</p>
+                    </article>
+                    <article>
+                        <h3>Liquid presence</h3>
+                        <p>Correct classification in all 100 controlled trials. Sensor placement affected detection.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer class="shell site-footer">
+        <p>© 2026 Joana Gomes</p>
+        <a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a>
+    </footer>
 </body>
 </html>
