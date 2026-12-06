@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Baby Bottle | Joana Gomes</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav><strong>Joana Gomes</strong><a href="../index.html#projects">Back to selected projects</a></nav>
+    </header>
+    <main>
+        <p>Biomedical Engineering · Final-year Erasmus project · February 2026</p>
+        <h1>Smart Baby Bottle</h1>
+        <p>I built a sensor-equipped feeding bottle around an Arduino Nano 33 IoT.
+            It monitors four parameters in real time and shows the readings directly on an OLED display.</p>
+        <figure>
+            <img src="../assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
+                style="width: 100%; max-width: 24rem; height: auto;"
+                alt="Feeding bottle with externally mounted sensors wired to a breadboard">
+            <figcaption>The assembled prototype used for bench testing.</figcaption>
+        </figure>
+        <h2>Sensor integration and bench tests</h2>
+        <article>
+            <h3>Milk temperature</h3>
+            <p>I calibrated the externally mounted MCP9808 against a reference thermometer using a linear fit.
+                The tests showed an absolute error of 1.76 °C. External placement and thermal lag
+                were possible sources of the remaining error.</p>
+        </article>
+        <article>
+            <h3>Bottle tilt</h3>
+            <p>I calibrated the MPU6050 and combined its accelerometer and gyroscope readings with a
+                complementary filter. At the 90° reference position, the mean reading was 89.84°.</p>
+        </article>
+        <article>
+            <h3>Sucking events</h3>
+            <p>I smoothed the force-sensitive resistor signal and used a threshold and debounce interval
+                to count compressions. Across five trials of 100 simulated compressions each, the
+                prototype counted 101 events per trial on average, a slight overcount.</p>
+        </article>
+        <article>
+            <h3>Liquid presence</h3>
+            <p>A non-contact sensor detected whether liquid was present at its mounting height.
+                It correctly classified all 100 controlled trials. Sensor placement affected detection.</p>
+        </article>
+    </main>
+</body>
+</html>
