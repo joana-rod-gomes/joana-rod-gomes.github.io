@@ -471,9 +471,13 @@ img {
     height: auto;
 }
 
-.prototype-media,
-.clinic-media {
+.prototype-media {
     background: #c8c3b6;
+}
+
+.biolance-media {
+    place-items: center;
+    background: radial-gradient(ellipse at 30% 0%, #e8f3da, #aecc9f);
 }
 
 .project-media > img {
@@ -486,6 +490,13 @@ img {
 
 .prototype-media img {
     object-position: center 38%;
+}
+
+.biolance-media > img {
+    position: static;
+    width: 82%;
+    height: auto;
+    border-radius: 8px;
 }
 
 .project-copy {
@@ -743,6 +754,16 @@ img {
     width: min(86%, 58rem);
 }
 
+.case-cover .biolance-media {
+    width: 100%;
+    min-height: 9rem;
+    aspect-ratio: 3;
+}
+
+.case-cover .biolance-media > img {
+    max-width: 46rem;
+}
+
 .case-cover .prototype-media {
     background: #302f2b;
 }
@@ -822,6 +843,47 @@ img {
     margin-top: 9px;
     color: var(--muted);
     font-size: 0.9rem;
+}
+
+.biolance-gallery {
+    margin-top: clamp(35px, 6vw, 72px);
+    padding-bottom: 0;
+}
+
+.biolance-gallery-group + .biolance-gallery-group {
+    margin-top: 36px;
+}
+
+.biolance-gallery-group h3 {
+    margin-bottom: 14px;
+    font-size: clamp(1.25rem, 3vw, 1.65rem);
+    letter-spacing: -0.035em;
+}
+
+.biolance-gallery .case-figure a {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: #e7f0e2;
+}
+
+.biolance-gallery .case-figure a:hover {
+    border-color: var(--accent);
+}
+
+.biolance-gallery .case-figure img {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
 }
 
 .case-nav {
