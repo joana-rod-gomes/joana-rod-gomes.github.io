@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f3ec">
+    <meta name="theme-color" content="#faf7f2">
     <meta name="description" content="GlicoTrack is a healthcare information system for type 2 diabetes management. A project by Joana Gomes at ISEP.">
     <title>GlicoTrack | Joana Gomes</title>
     <link rel="stylesheet" href="../css/portfolio.css">
+    <script src="../js/script.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-    <header class="site-header">
-        <nav class="shell site-nav case-nav" aria-label="Primary">
+    <header class="case-header">
+        <nav class="shell case-nav" aria-label="Primary">
             <a class="wordmark" href="../index.html">
-                <span class="monogram" aria-hidden="true">JG</span>
+                <img class="profile-photo" src="../assets/images/foto_perfil.jpeg" width="1600" height="1600" alt="">
                 Joana Gomes
             </a>
-            <a class="nav-external" href="../index.html#projects">Projects <span aria-hidden="true">↗</span></a>
+            <a class="case-back" href="../index.html#projects"><span aria-hidden="true">&larr;</span> All projects</a>
         </nav>
     </header>
 
@@ -69,21 +70,120 @@
         <section class="case-section" aria-labelledby="outcome-title">
             <h2 id="outcome-title">What I delivered</h2>
             <p>The portal brings patient search, alerts and clinical overviews into one workflow. The XML export provides a structured file for exchanging clinical data. The source code is in a private repository.</p>
-            <div class="case-grid case-grid--gallery">
-                <figure class="case-figure">
-                    <a href="../assets/images/glicotrack/screenshots/clinical-overview.png" aria-label="Open full-size clinical overview">
-                        <img src="../assets/images/glicotrack/screenshots/clinical-overview.png" width="1386" height="609"
-                            alt="GlicoTrack clinical overview for a selected patient" loading="lazy">
-                    </a>
-                    <figcaption>Clinical overview for a selected patient.</figcaption>
-                </figure>
-                <figure class="case-figure">
-                    <a href="../assets/images/glicotrack/screenshots/xml-interoperability.png" aria-label="Open full-size XML export interface">
-                        <img src="../assets/images/glicotrack/screenshots/xml-interoperability.png" width="1420" height="618"
-                            alt="GlicoTrack interface for exchanging structured clinical data" loading="lazy">
-                    </a>
-                    <figcaption>XML export for structured clinical data exchange.</figcaption>
-                </figure>
+        </section>
+
+        <section class="section case-gallery" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <h2 id="gallery-title">Inside GlicoTrack</h2>
+                <p>Select any image to view it at full size.</p>
+            </div>
+
+            <div class="case-gallery-group">
+                <h3>Clinical monitoring</h3>
+                <div class="case-grid">
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/clinical-overview.png" aria-label="View full-size clinical overview">
+                            <img src="../assets/images/glicotrack/screenshots/clinical-overview.png" width="1386" height="609"
+                                alt="Patient overview with clinical alerts, profile information and a date range filter" loading="lazy">
+                        </a>
+                        <figcaption>Patient clinical overview</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/insulin-history.png" aria-label="View full-size insulin administration history">
+                            <img src="../assets/images/glicotrack/screenshots/insulin-history.png" width="1394" height="617"
+                                alt="Insulin dashboard with daily dose totals and administration charts" loading="lazy">
+                        </a>
+                        <figcaption>Insulin administration history</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/physical-activity.png" aria-label="View full-size physical activity dashboard">
+                            <img src="../assets/images/glicotrack/screenshots/physical-activity.png" width="1419" height="628"
+                                alt="Activity dashboard with weekly exercise minutes and daily bars" loading="lazy">
+                        </a>
+                        <figcaption>Physical activity dashboard</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/xml-interoperability.png" aria-label="View full-size XML data exchange interface">
+                            <img src="../assets/images/glicotrack/screenshots/xml-interoperability.png" width="1420" height="618"
+                                alt="Clinical data export options and XML file upload form" loading="lazy">
+                        </a>
+                        <figcaption>Clinical data exchange via XML</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-gallery-group">
+                <h3>Nutrition and meal planning</h3>
+                <div class="case-grid">
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/nutritional-analysis.png" aria-label="View full-size nutritional analysis">
+                            <img src="../assets/images/glicotrack/screenshots/nutritional-analysis.png" width="1421" height="625"
+                                alt="Nutrition dashboard showing nutrient intake and a record of meals by day" loading="lazy">
+                        </a>
+                        <figcaption>Nutritional analysis</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/meal-plans.png" aria-label="View full-size meal plan overview">
+                            <img src="../assets/images/glicotrack/screenshots/meal-plans.png" width="1423" height="612"
+                                alt="Patient meal plans with dates, status and available actions" loading="lazy">
+                        </a>
+                        <figcaption>Meal plan overview</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/create-meal-plan.png" aria-label="View full-size meal plan editor">
+                            <img src="../assets/images/glicotrack/screenshots/create-meal-plan.png" width="1432" height="617"
+                                alt="Meal plan editor with fields for dates, meals and food portions" loading="lazy">
+                        </a>
+                        <figcaption>Meal plan editor</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-gallery-group">
+                <h3>Account access</h3>
+                <div class="case-grid">
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/login.png" aria-label="View full-size sign-in screen">
+                            <img src="../assets/images/glicotrack/screenshots/login.png" width="665" height="525"
+                                alt="Sign-in form with email and password fields and an option to create an account" loading="lazy">
+                        </a>
+                        <figcaption>Sign-in screen</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/registration.png" aria-label="View full-size patient registration form">
+                            <img src="../assets/images/glicotrack/screenshots/registration.png" width="677" height="516"
+                                alt="Patient account form with name, email and password fields" loading="lazy">
+                        </a>
+                        <figcaption>Patient registration</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/screenshots/password-recovery.png" aria-label="View full-size password recovery screen">
+                            <img src="../assets/images/glicotrack/screenshots/password-recovery.png" width="888" height="690"
+                                alt="Email form for requesting a password reset link" loading="lazy">
+                        </a>
+                        <figcaption>Password recovery</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="case-gallery-group">
+                <h3>System design</h3>
+                <div class="case-grid">
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/diagrams/system-architecture.png" aria-label="View full-size system architecture diagram">
+                            <img src="../assets/images/glicotrack/diagrams/system-architecture.png" width="795" height="1310"
+                                alt="Architecture diagram mapping the user interfaces, application layers and data storage" loading="lazy">
+                        </a>
+                        <figcaption>System architecture</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="../assets/images/glicotrack/diagrams/entity-relationship.png" aria-label="View full-size entity-relationship diagram">
+                            <img src="../assets/images/glicotrack/diagrams/entity-relationship.png" width="783" height="1096"
+                                alt="Data model with entities, attributes and the relationships between them" loading="lazy">
+                        </a>
+                        <figcaption>Entity-relationship diagram</figcaption>
+                    </figure>
+                </div>
             </div>
         </section>
     </main>

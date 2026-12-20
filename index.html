@@ -3,298 +3,353 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f4f3ec">
+    <meta name="theme-color" content="#faf7f2">
     <meta name="description"
         content="Joana Gomes, a biomedical engineering graduate and MSc student in Porto. Explore my work in clinical software and biomedical instrumentation.">
     <title>Joana Gomes | Biomedical Engineering Portfolio</title>
     <link rel="stylesheet" href="css/portfolio.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <header class="site-header">
-        <nav class="shell site-nav" aria-label="Primary">
-            <a class="wordmark" href="#top">
-                <span class="monogram" aria-hidden="true">JG</span>
-                Joana Gomes
-            </a>
-            <div class="nav-links">
-                <a href="#projects">Work</a>
-                <a href="#skills">Skills</a>
-                <a href="#education">Education</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <a class="nav-external" href="https://github.com/joana-rod-gomes">
-                GitHub <span aria-hidden="true">↗</span>
-            </a>
-        </nav>
-    </header>
-
-    <main id="main-content" tabindex="-1">
-        <section class="shell hero" id="about" aria-labelledby="hero-title">
-            <div class="hero-copy">
-                <p class="eyebrow hero-label"><span aria-hidden="true"></span> Biomedical engineering · Porto, PT</p>
-                <h1 id="hero-title">Engineering <em>for healthcare.</em></h1>
-                <p class="hero-intro">I’m Joana Gomes, a Bioengineering MSc student. I build clinical software and prototype devices for biomedical measurement.</p>
-                <a class="button button-light" href="#projects">
-                    Explore projects <span aria-hidden="true">↓</span>
+    <div class="page-layout">
+        <header class="site-sidebar">
+            <div class="sidebar-inner">
+                <a class="wordmark" href="#about">
+                    <img class="profile-photo" src="assets/images/foto_perfil.jpeg" width="1600" height="1600" alt="">
+                    <span>Joana Gomes</span>
+                </a>
+                <p class="sidebar-role">Biomedical Engineer</p>
+                <nav class="section-nav" aria-label="Primary">
+                    <a href="#about" aria-current="location">About</a>
+                    <a href="#education">Education</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <a class="nav-external" href="https://github.com/joana-rod-gomes">
+                    GitHub <span aria-hidden="true">↗</span>
                 </a>
             </div>
+        </header>
 
-            <figure class="signal-panel">
-                <div class="signal-plot" aria-hidden="true">
-                    <div class="signal-rings"></div>
-                    <div class="signal-marker signal-marker-left"></div>
-                    <div class="signal-marker signal-marker-right"></div>
-                    <div class="signal-wave"></div>
-                    <div class="signal-point"></div>
-                </div>
-                <figcaption class="signal-caption">
-                    <span>Biomedical signal</span>
-                    <span>Illustrative trace</span>
-                </figcaption>
-            </figure>
-        </section>
-
-        <section class="shell section" id="projects" aria-labelledby="projects-title">
-            <div class="section-heading">
-                <h2 id="projects-title">Selected projects<span aria-hidden="true">.</span></h2>
-                <p>From clinical workflows to sensor prototypes, a closer look at what I built and how it works.</p>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card">
-                    <figure class="project-media software-media">
-                        <div class="software-window">
-                            <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-                            <img src="assets/images/glicotrack/screenshots/physician-patients.png" width="1411" height="629"
-                                alt="GlicoTrack physician portal showing patient search and clinical alerts">
+        <div class="content-column">
+            <main id="main-content" tabindex="-1">
+                <section class="shell hero" id="about" aria-labelledby="hero-title">
+                    <div class="hero-copy">
+                        <h1 id="hero-title">Hi!<em>I'm Joana Gomes.</em></h1>
+                        <p class="hero-intro">I am a Biomedical Engineering graduate currently pursuing a Master’s in Bioengineering at the University of Porto. I am passionate about digital health, medical technology, and artificial intelligence, with a particular interest in developing innovative solutions to improve healthcare.</p>
+                        <p class="hero-intro">In my free time, I enjoy travelling, staying active, exploring new technologies, and spending time with friends and family.</p>
+                        <div class="hero-actions">
+                            <a class="button" href="assets/Joana_Gomes_CV.pdf" download>Download CV</a>
+                            <a class="button" href="https://www.linkedin.com/in/joanargomes/">LinkedIn</a>
                         </div>
-                        <figcaption class="media-caption">Interface screenshot</figcaption>
+                    </div>
+                    <figure class="signal-panel">
+                        <div class="signal-plot" aria-hidden="true">
+                            <div class="signal-rings"></div>
+                            <div class="signal-marker signal-marker-left"></div>
+                            <div class="signal-marker signal-marker-right"></div>
+                            <div class="signal-wave"></div>
+                            <div class="signal-point"></div>
+                        </div>
                     </figure>
-                    <div class="project-copy">
-                        <p class="project-meta">Medical informatics</p>
-                        <h3>GlicoTrack</h3>
-                        <p>A platform for monitoring type 2 diabetes, planning meals and reviewing clinical alerts.</p>
-                        <p class="project-role"><strong>My role</strong> Physician portal development</p>
-                        <ul class="project-stack" role="list" aria-label="Selected technologies">
-                            <li>Angular</li>
-                            <li>Node.js</li>
-                            <li>MongoDB</li>
-                            <li>XML/XSD</li>
-                        </ul>
-                        <a class="project-link" href="projects/glicotrack.html" aria-label="View case study for GlicoTrack">
-                            View case study <span aria-hidden="true">↗</span>
+                </section>
+                <section class="shell section timeline-section" id="education" aria-labelledby="education-title">
+                    <div class="section-heading">
+                        <h2 id="education-title">Education</h2>
+                    </div>
+                    <ol class="timeline-list" role="list">
+                        <li>
+                            <p class="eyebrow"><time datetime="2026">2026</time> – present</p>
+                            <div>
+                                <h3>MSc in Bioengineering</h3>
+                                <p>Biomedical Engineering specialisation (FEUP/ICBAS)</p>
+                                <p>University of Porto, Portugal</p>
+                            </div>
+                        </li>
+                        <li>
+                            <p class="eyebrow"><time datetime="2023-09">Sep 2023</time> – <time datetime="2026-02">Jul 2026</time></p>
+                            <div>
+                                <h3>BSc in Biomedical Engineering</h3>
+                                <p>Instituto Superior de Engenharia do Porto (ISEP)</p>
+                                <p>Technical University of Porto, Portugal</p>
+                            </div>
+                        </li>
+                        <li>
+                            <p class="eyebrow"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
+                            <div>
+                                <h3>Erasmus+ International Mobility</h3>
+                                <p>Łódź University of Technology (TUL)</p>
+                                <p>Łódź, Poland</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+                <section class="shell section timeline-section" id="experience" aria-labelledby="experience-title">
+                    <div class="section-heading">
+                        <h2 id="experience-title">Work experience</h2>
+                    </div>
+                    <ol class="timeline-list" role="list">
+                        <li>
+                            <p class="eyebrow"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-07">Jul 2026</time></p>
+                            <div>
+                                <h3>Daylife, Lousada, Portugal</h3>
+                                <p> Biomedical Engineering Intern</p>
+                                <p class="timeline-description">I helped develop a web platform for managing hospital robots, with a focus on real-time logistics algorithms, mission scheduling, inventory and equipment management, analytics, and integration with hospital information systems.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </section>
+                <section class="shell section" id="projects" aria-labelledby="projects-title">
+                    <div class="section-heading">
+                        <h2 id="projects-title">Selected projects</h2>
+                    </div>
+                    <div class="projects-grid">
+                        <a class="project-card" href="projects/glicotrack.html" aria-labelledby="glicotrack-title">
+                            <figure class="project-media software-media">
+                                <div class="software-window">
+                                    <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+                                    <img src="assets/images/glicotrack/screenshots/physician-patients.png" width="1411" height="629"
+                                        alt="GlicoTrack physician portal showing patient search and clinical alerts">
+                                </div>
+                                <figcaption class="media-caption">Interface screenshot</figcaption>
+                            </figure>
+                            <div class="project-copy">
+                                <p class="project-meta">Medical informatics</p>
+                                <h3 id="glicotrack-title">GlicoTrack</h3>
+                                <p>A platform for monitoring type 2 diabetes, planning meals and reviewing clinical alerts.</p>
+                                <p class="project-role"><strong>My role</strong> Physician portal development</p>
+                                <ul class="project-stack" role="list" aria-label="Selected technologies">
+                                    <li>Angular</li>
+                                    <li>Node.js</li>
+                                    <li>MongoDB</li>
+                                    <li>XML/XSD</li>
+                                </ul>
+                            </div>
+                        </a>
+                        <a class="project-card" href="projects/smart-baby-bottle.html" aria-labelledby="smart-baby-bottle-title">
+                            <figure class="project-media prototype-media">
+                                <img src="assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
+                                    alt="Smart Baby Bottle prototype with sensors wired to a breadboard">
+                                <figcaption class="media-caption">Prototype photograph</figcaption>
+                            </figure>
+                            <div class="project-copy">
+                                <p class="project-meta">Biomedical instrumentation</p>
+                                <h3 id="smart-baby-bottle-title">Smart Baby Bottle</h3>
+                                <p>A feeding bottle that measures temperature, tilt, sucking events and liquid presence.</p>
+                                <p class="project-role"><strong>My role</strong> Prototyping and bench testing</p>
+                                <ul class="project-stack" role="list" aria-label="Selected technologies">
+                                    <li>Arduino Nano 33 IoT</li>
+                                    <li>MCP9808</li>
+                                    <li>MPU6050</li>
+                                    <li>OLED</li>
+                                </ul>
+                            </div>
+                        </a>
+                        <a class="project-card" id="biolance" href="projects/biolance.html" aria-labelledby="biolance-title">
+                            <figure class="project-media biolance-media">
+                                <img src="assets/images/biolance/logo.jpg" width="699" height="183"
+                                    alt="BioLance logo">
+                                <figcaption class="media-caption">Project logo</figcaption>
+                            </figure>
+                            <div class="project-copy">
+                                <p class="project-meta">Healthcare information systems</p>
+                                <h3 id="biolance-title">BioLance</h3>
+                                <p>A clinic management system for appointment scheduling, invoicing and payment tracking.</p>
+                                <p class="project-role"><strong>My role</strong> Clinic management development</p>
+                                <ul class="project-stack" role="list" aria-label="Selected technologies">
+                                    <li>PHP</li>
+                                    <li>MySQL</li>
+                                    <li>JavaScript</li>
+                                </ul>
+                            </div>
                         </a>
                     </div>
-                </article>
-
-                <article class="project-card">
-                    <figure class="project-media prototype-media">
-                        <img src="assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
-                            alt="Smart Baby Bottle prototype with sensors wired to a breadboard">
-                        <figcaption class="media-caption">Prototype photograph</figcaption>
-                    </figure>
-                    <div class="project-copy">
-                        <p class="project-meta">Biomedical instrumentation</p>
-                        <h3>Smart Baby Bottle</h3>
-                        <p>A feeding bottle that measures temperature, tilt, sucking events and liquid presence.</p>
-                        <p class="project-role"><strong>My role</strong> Prototyping and bench testing</p>
-                        <ul class="project-stack" role="list" aria-label="Selected technologies">
-                            <li>Arduino Nano 33 IoT</li>
-                            <li>MCP9808</li>
-                            <li>MPU6050</li>
-                            <li>OLED</li>
-                        </ul>
-                        <a class="project-link" href="projects/smart-baby-bottle.html" aria-label="View case study for Smart Baby Bottle">
-                            View case study <span aria-hidden="true">↗</span>
-                        </a>
+                </section>
+                <section class="shell section" id="skills" aria-labelledby="skills-title">
+                    <div class="section-heading">
+                        <h2 id="skills-title">Technical skills</h2>
                     </div>
-                </article>
-
-                <article class="project-card" id="biolance">
-                    <figure class="project-media biolance-media">
-                        <img src="assets/images/biolance/logo.jpg" width="699" height="183"
-                            alt="BioLance logo">
-                        <figcaption class="media-caption">Project logo</figcaption>
-                    </figure>
-                    <div class="project-copy">
-                        <p class="project-meta">Healthcare information systems</p>
-                        <h3>BioLance</h3>
-                        <p>A clinic management system for appointment scheduling, invoicing and payment tracking.</p>
-                        <p class="project-role"><strong>My role</strong> Clinic management development</p>
-                        <ul class="project-stack" role="list" aria-label="Selected technologies">
-                            <li>PHP</li>
-                            <li>MySQL</li>
-                            <li>JavaScript</li>
-                        </ul>
-                        <a class="project-link" href="projects/biolance.html" aria-label="View case study for BioLance">
-                            View case study <span aria-hidden="true">↗</span>
-                        </a>
+                    <div class="skills-grid">
+                        <div class="skill-group">
+                            <h3>Programming</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/python.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Python</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/typescript.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>TypeScript</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/javascript.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>JavaScript</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/dart.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Dart</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/php.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>PHP</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/html5.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>HTML</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/css3.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>CSS</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Software development</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/angular.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Angular</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/nodejs.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Node.js</span>
+                                </li>
+                                <li>
+                                    <img class="skill-wordmark" src="assets/images/skills/express.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Express.js</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/flutter.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Flutter</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/bootstrap.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Bootstrap</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Data modelling</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/mongodb.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>MongoDB</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/mongoose.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Mongoose</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/sqlite.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>SQLite 3</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/mysql.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>MySQL</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/heidisql.png" width="48" height="48" alt="" loading="lazy">
+                                    <span>HeidiSQL</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/uml.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>UML</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>AI and data science</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/numpy.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>NumPy</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/pandas.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Pandas</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/matplotlib.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Matplotlib</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/jupyter.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Jupyter Notebook</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Embedded systems</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/arduino.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Arduino</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/espressif.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>ESP8266</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Engineering design</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/solidworks.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>SolidWorks</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="skill-group">
+                            <h3>Development tools</h3>
+                            <ul role="list">
+                                <li>
+                                    <img src="assets/images/skills/git.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Git</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/github.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>GitHub</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/gitlab.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>GitLab</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/docker.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>Docker</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/vscode.svg" width="48" height="48" alt="" loading="lazy">
+                                    <span>VS Code</span>
+                                </li>
+                                <li>
+                                    <img src="assets/images/skills/bruno.png" width="48" height="48" alt="" loading="lazy">
+                                    <span>Bruno API Client</span>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="shell section" id="skills" aria-labelledby="skills-title">
-            <div class="section-heading">
-                <h2 id="skills-title">Technical skills<span aria-hidden="true">.</span></h2>
-                <p>The tools and methods I use to build software, test prototypes and analyse data.</p>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-group">
-                    <h3>Programming</h3>
-                    <ul role="list">
-                        <li>Python</li>
-                        <li>TypeScript</li>
-                        <li>JavaScript</li>
-                        <li>Dart</li>
-                        <li>PHP</li>
-                        <li>SQL</li>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Software development</h3>
-                    <ul role="list">
-                        <li>Angular</li>
-                        <li>Node.js</li>
-                        <li>Express.js</li>
-                        <li>Flutter</li>
-                        <li>Bootstrap</li>
-                        <li>REST APIs</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Data modelling</h3>
-                    <ul role="list">
-                        <li>MongoDB</li>
-                        <li>Mongoose</li>
-                        <li>MySQL</li>
-                        <li>SQLite</li>
-                        <li>Drift</li>
-                        <li>UML</li>
-                        <li>ER diagrams</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>AI and data science</h3>
-                    <ul role="list">
-                        <li>Machine learning</li>
-                        <li>NumPy</li>
-                        <li>Pandas</li>
-                        <li>Matplotlib</li>
-                        <li>Data analysis</li>
-                        <li>Signal processing</li>
-                        <li>Jupyter Notebook</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Embedded systems</h3>
-                    <ul role="list">
-                        <li>Arduino</li>
-                        <li>ESP8266</li>
-                        <li>Sensors</li>
-                        <li>Bluetooth Low Energy</li>
-                        <li>Analog electronics</li>
-                        <li>Biomedical instrumentation</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Medical informatics</h3>
-                    <ul role="list">
-                        <li>Healthcare information systems</li>
-                        <li>Clinical data management</li>
-                        <li>XML</li>
-                        <li>XSD</li>
-                        <li>JWT</li>
-                        <li>Role-based access control</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Engineering design</h3>
-                    <ul role="list">
-                        <li>SolidWorks</li>
-                        <li>3D CAD modelling</li>
-                        <li>System architecture</li>
-                        <li>Technical documentation</li>
-                        <li>Prototyping</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Laboratory and research</h3>
-                    <ul role="list">
-                        <li>Cell culture</li>
-                        <li>Microscopy</li>
-                        <li>Cell counting</li>
-                        <li>Resazurin assay</li>
-                        <li>Experimental data analysis</li>
-                    </ul>
-                </div>
-                <div class="skill-group">
-                    <h3>Development tools</h3>
-                    <ul role="list">
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>GitLab</li>
-                        <li>Docker</li>
-                        <li>VS Code</li>
-                        <li>Bruno API Client</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="shell section education" id="education" aria-labelledby="education-title">
-            <div class="section-heading">
-                <h2 id="education-title">Education<span aria-hidden="true">.</span></h2>
-            </div>
-            <ol class="education-list" role="list">
-                <li>
-                    <p class="eyebrow"><time datetime="2026">2026</time> – present</p>
-                    <div>
-                        <h3>MSc in Bioengineering</h3>
-                        <p>Biomedical Engineering specialisation · FEUP and ICBAS</p>
-                        <p>University of Porto, Portugal</p>
+                </section>
+                <section class="shell section contact-section" id="contact" aria-labelledby="contact-title">
+                    <div class="section-heading">
+                        <h2 id="contact-title">Contact</h2>
                     </div>
-                </li>
-                <li>
-                    <p class="eyebrow">Completed <time datetime="2026">2026</time></p>
-                    <div>
-                        <h3>BSc in Biomedical Engineering</h3>
-                        <p>Instituto Superior de Engenharia do Porto (ISEP)</p>
-                        <p>Porto, Portugal</p>
-                    </div>
-                </li>
-                <li>
-                    <p class="eyebrow"><time datetime="2025-09">Sep 2025</time> – <time datetime="2026-02">Feb 2026</time></p>
-                    <div>
-                        <h3>Erasmus+ International Mobility</h3>
-                        <p>Biomedical Engineering · Łódź, Poland</p>
-                    </div>
-                </li>
-            </ol>
-        </section>
-
-        <section class="shell section contact-section" id="contact" aria-labelledby="contact-title">
-            <div class="contact-panel">
-                <div>
-                    <p class="eyebrow">Contact</p>
-                    <h2 id="contact-title">Let’s work <em>together.</em></h2>
-                    <p>I’m interested in opportunities and collaborations in biomedical engineering, digital health, software and applied AI.</p>
-                </div>
-                <a class="button button-light" href="https://github.com/joana-rod-gomes">
-                    Find me on GitHub <span aria-hidden="true">↗</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="shell site-footer">
-        <p>© 2026 Joana Gomes</p>
-        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-    </footer>
+                    <a class="contact-email" href="mailto:joana.rod.gomes@gmail.com">
+                        <span class="contact-icon" aria-hidden="true">&#9993;&#65038;</span>
+                        <span>joana.rod.gomes@gmail.com</span>
+                    </a>
+                </section>
+            </main>
+            <footer class="shell site-footer">
+                <p>© 2026 Joana Gomes</p>
+                <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+            </footer>
+        </div>
+    </div>
 </body>
 </html>
