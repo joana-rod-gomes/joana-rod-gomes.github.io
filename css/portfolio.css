@@ -400,6 +400,14 @@ img {
     border-top: 1px solid var(--line);
 }
 
+.page-layout main > :is(.hero, .section) {
+    min-height: calc(100dvh - var(--anchor-offset));
+}
+
+.page-layout main > .section {
+    margin-block-start: 32px;
+}
+
 .section-heading {
     display: grid;
     gap: 10px;
@@ -419,6 +427,7 @@ img {
 .timeline-section {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 2fr);
+    align-content: start;
     gap: 14px 28px;
 }
 
