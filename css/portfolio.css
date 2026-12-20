@@ -735,49 +735,54 @@ img {
 }
 
 .case-study {
-    padding-block: clamp(38px, 6vw, 80px) 32px;
+    max-width: 50rem;
+    padding-block: clamp(28px, 4vw, 52px) 32px;
 }
 
 .case-heading {
     max-width: 45rem;
-    margin-bottom: 30px;
+    margin-bottom: 24px;
 }
 
 .case-heading h1 {
     margin-block: 10px 13px;
-    font-size: clamp(2.8rem, 7.7vw, 6.2rem);
+    font-size: clamp(2rem, 5vw, 3.5rem);
     letter-spacing: -0.065em;
     text-wrap: initial;
 }
 
 .case-summary {
-    font-size: clamp(1.04rem, 2vw, 1.25rem);
+    max-width: 62ch;
+    font-size: clamp(1rem, 1.5vw, 1.0625rem);
 }
 
 .case-heading .project-stack {
     margin-bottom: 0;
 }
 
+.case-cover {
+    max-width: 34rem;
+}
+
 .case-cover .project-media {
-    max-height: 33rem;
-    aspect-ratio: 2;
+    aspect-ratio: 2.6;
 }
 
 .case-cover .glicotrack-media img {
-    width: min(38%, 14rem);
+    width: min(32%, 8rem);
 }
 
 .case-cover .biolance-media {
-    min-height: 9rem;
     aspect-ratio: 3;
 }
 
 .case-cover .biolance-media img {
-    max-width: 39rem;
+    max-width: 24rem;
 }
 
 .case-cover .prototype-media {
-    min-height: min(100vw, 26rem);
+    max-width: 25rem;
+    aspect-ratio: 4 / 3;
 }
 
 .case-cover .prototype-media img {
@@ -796,13 +801,14 @@ img {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
     gap: 12px 30px;
-    margin-top: clamp(32px, 5vw, 58px);
-    padding-top: 25px;
+    margin-top: clamp(26px, 4vw, 40px);
+    padding-top: 20px;
     border-top: 1px solid var(--line);
 }
 
-.case-section h2 {
-    font-size: clamp(1.8rem, 3.2vw, 2.65rem);
+.case-section h2,
+.case-gallery .section-heading h2 {
+    font-size: clamp(1.375rem, 2.6vw, 1.875rem);
     letter-spacing: -0.047em;
     text-wrap: initial;
 }
@@ -815,6 +821,10 @@ img {
 
 .case-section li + li {
     margin-top: 7px;
+}
+
+.case-report {
+    margin-top: 16px;
 }
 
 .case-findings {
@@ -833,7 +843,7 @@ img {
 
 .case-findings h3 {
     margin-bottom: 6px;
-    font-size: 1.3rem;
+    font-size: 1.125rem;
 }
 
 .case-grid {
@@ -860,8 +870,8 @@ img {
 }
 
 .case-gallery {
-    margin-top: clamp(32px, 5vw, 58px);
-    padding-bottom: 0;
+    margin-top: clamp(26px, 4vw, 40px);
+    padding-block: 20px 0;
 }
 
 .case-gallery-group + .case-gallery-group {
@@ -870,7 +880,7 @@ img {
 
 .case-gallery-group h3 {
     margin-bottom: 12px;
-    font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+    font-size: clamp(1.125rem, 2vw, 1.375rem);
     text-wrap: initial;
 }
 
@@ -1036,10 +1046,6 @@ img {
     .timeline-section {
         gap: 4px;
     }
-
-    .case-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
 
 @media (max-width: 420px) {
@@ -1050,6 +1056,10 @@ img {
     .case-grid,
     .case-findings {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .case-grid {
+        max-width: 18rem;
     }
 
     .case-nav .wordmark {
