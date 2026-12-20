@@ -491,16 +491,21 @@ img {
     margin-top: 10px;
 }
 
+#projects .section-heading {
+    margin-bottom: clamp(30px, 4vw, 48px);
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: clamp(16px, 2.4vw, 28px);
+    gap: clamp(36px, 4vw, 48px) clamp(28px, 3.8vw, 44px);
 }
 
 .project-card {
     display: flex;
     min-width: 0;
     flex-direction: column;
+    gap: clamp(22px, 2.7vw, 28px);
     text-decoration: none;
 }
 
@@ -567,7 +572,7 @@ img {
     flex: 1;
     flex-direction: column;
     align-items: start;
-    padding-block: 16px 0;
+    padding-bottom: 18px;
     border-bottom: 1px solid var(--line);
 }
 
@@ -577,7 +582,7 @@ img {
 }
 
 .project-copy h3 {
-    margin-block: 7px 8px;
+    margin-block: 10px 14px;
     font-size: clamp(1.48rem, 2.35vw, 2.1rem);
     letter-spacing: -0.038em;
     text-wrap: initial;
@@ -610,6 +615,11 @@ img {
     background: #eee7df;
     color: #594944;
     font: 0.73rem/1.45 var(--mono);
+}
+
+.project-copy .project-stack {
+    gap: 8px 10px;
+    margin-block: 18px 0;
 }
 
 .skills-grid {
@@ -893,17 +903,12 @@ img {
 @media (min-width: 621px) and (max-width: 1050px) {
     .projects-grid {
         grid-template-columns: minmax(0, 1fr);
-        gap: 24px;
     }
 
     .project-card {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-        gap: 20px;
-    }
-
-    .project-copy {
-        padding-top: 0;
+        gap: 26px;
     }
 }
 
@@ -1030,10 +1035,6 @@ img {
 
     .timeline-section {
         gap: 4px;
-    }
-
-    .projects-grid {
-        gap: 25px;
     }
 
     .case-grid {
