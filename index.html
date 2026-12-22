@@ -40,9 +40,10 @@
                 <section class="shell hero" id="about" aria-labelledby="hero-title">
                     <div class="hero-copy">
                         <h1 id="hero-title">Hi!<em>I'm Joana Gomes.</em></h1>
-                        <p class="hero-intro">I am a Biomedical Engineering graduate currently pursuing a Master’s in Bioengineering at the University of Porto. I am passionate about digital health, medical technology, and artificial intelligence, with a particular interest in developing innovative solutions to improve healthcare.</p>
-                        <p class="hero-intro">In my free time, I enjoy travelling, staying active, exploring new technologies, and spending time with friends and family.</p>
+                        <p class="hero-intro">I’m a biomedical engineer and MSc student at the University of Porto. I build software for healthcare and sensor-based prototypes, from a clinical monitoring portal to an instrumented feeding bottle.</p>
+                        <p class="hero-intro">Outside engineering, I enjoy travelling, staying active, and spending time with friends and family.</p>
                         <div class="hero-actions">
+                            <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
                             <a class="button" href="assets/Joana_Gomes_CV.pdf" download>
                                 Download CV
                                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"
@@ -74,7 +75,7 @@
                     </div>
                     <ol class="timeline-list" role="list">
                         <li>
-                            <p class="eyebrow"><time datetime="2026">2026</time> – present</p>
+                            <p class="eyebrow"><time datetime="2026-09">Sep 2026</time> – present</p>
                             <div>
                                 <h3>MSc in Bioengineering</h3>
                                 <p>Biomedical Engineering specialisation (FEUP/ICBAS)</p>
@@ -82,7 +83,7 @@
                             </div>
                         </li>
                         <li>
-                            <p class="eyebrow"><time datetime="2023-09">Sep 2023</time> – <time datetime="2026-02">Jul 2026</time></p>
+                            <p class="eyebrow"><time datetime="2023-09">Sep 2023</time> – <time datetime="2026-07">Jul 2026</time></p>
                             <div>
                                 <h3>BSc in Biomedical Engineering</h3>
                                 <p>Instituto Superior de Engenharia do Porto (ISEP)</p>
@@ -108,8 +109,8 @@
                             <p class="eyebrow"><time datetime="2026-04">Apr 2026</time> – <time datetime="2026-07">Jul 2026</time></p>
                             <div>
                                 <h3>Daylife, Lousada, Portugal</h3>
-                                <p> Biomedical Engineering Intern</p>
-                                <p class="timeline-description">I helped develop a web platform for managing hospital robots, with a focus on real-time logistics algorithms, mission scheduling, inventory and equipment management, analytics, and integration with hospital information systems.</p>
+                                <p>Biomedical Engineering Intern</p>
+                                <p class="timeline-description">I helped develop a web platform for hospital robot logistics, where staff could schedule robot missions and track equipment. My work focused on real-time logistics algorithms, mission scheduling, inventory and equipment management, analytics, and integration with hospital information systems.</p>
                             </div>
                         </li>
                     </ol>
@@ -120,9 +121,8 @@
                     </div>
                     <div class="projects-grid">
                         <a class="project-card" href="projects/glicotrack.html" aria-labelledby="glicotrack-title">
-                            <figure class="project-media glicotrack-media">
-                                <img src="assets/images/glicotrack/logo.png" width="236" height="236" alt="GlicoTrack logo">
-                                <figcaption class="media-caption">Project logo</figcaption>
+                            <figure class="project-media screenshot-media">
+                                <img src="assets/images/glicotrack/screenshots/physician-patients.png" width="1411" height="629" alt="GlicoTrack portal with patient search and clinical alert filters">
                             </figure>
                             <div class="project-copy">
                                 <p class="project-meta">Medical informatics</p>
@@ -140,7 +140,6 @@
                             <figure class="project-media prototype-media">
                                 <img src="assets/images/smart-baby-bottle/prototype.jpg" width="692" height="923"
                                     alt="Smart Baby Bottle prototype with sensors wired to a breadboard">
-                                <figcaption class="media-caption">Prototype photograph</figcaption>
                             </figure>
                             <div class="project-copy">
                                 <p class="project-meta">Biomedical instrumentation</p>
@@ -154,10 +153,9 @@
                             </div>
                         </a>
                         <a class="project-card" id="biolance" href="projects/biolance.html" aria-labelledby="biolance-title">
-                            <figure class="project-media biolance-media">
-                                <img src="assets/images/biolance/logo.jpg" width="699" height="183"
-                                    alt="BioLance logo">
-                                <figcaption class="media-caption">Project logo</figcaption>
+                            <figure class="project-media screenshot-media">
+                                <img src="assets/images/biolance/screenshots/invoices.jpg" width="1409" height="740"
+                                    alt="BioLance invoice list showing paid, issued and cancelled states">
                             </figure>
                             <div class="project-copy">
                                 <p class="project-meta">Healthcare information systems</p>
@@ -176,6 +174,20 @@
                     <div class="section-heading">
                         <h2 id="skills-title">Technical skills</h2>
                     </div>
+                    <ul class="skill-highlights" role="list" aria-label="Skills in practice">
+                        <li>
+                            <h3>Sensor integration &amp; calibration</h3>
+                            <p>Integrated four sensors with an Arduino and calibrated the temperature and tilt readings. <a href="projects/smart-baby-bottle.html#contribution-title">Smart Baby Bottle</a></p>
+                        </li>
+                        <li>
+                            <h3>Signal processing</h3>
+                            <p>Combined accelerometer and gyroscope readings and filtered force measurements to count simulated sucking events. <a href="projects/smart-baby-bottle.html#outcome-title">Smart Baby Bottle</a></p>
+                        </li>
+                        <li>
+                            <h3>API testing &amp; data exchange</h3>
+                            <p>Tested REST endpoints with Bruno and integrated an XML export backed by an XSD schema. <a href="projects/glicotrack.html#contribution-title">GlicoTrack</a></p>
+                        </li>
+                    </ul>
                     <div class="skills-grid">
                         <div class="skill-group">
                             <h3>Programming</h3>
