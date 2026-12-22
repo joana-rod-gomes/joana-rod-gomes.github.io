@@ -246,9 +246,9 @@ img {
 }
 
 .hero-intro {
-    max-width: 32rem;
+    max-width: 29rem;
     margin-block: 20px 24px;
-    font-size: 1rem;
+    font-size: clamp(0.82rem, 1.35vw, 0.82rem);
 }
 
 .hero-actions {
@@ -275,16 +275,6 @@ img {
 .button:hover {
     border-color: var(--accent);
     background: var(--rose);
-}
-
-.button-primary {
-    border-color: var(--accent);
-    background: var(--accent);
-    color: var(--paper);
-}
-
-.button-primary:hover {
-    background: #623040;
 }
 
 .hero-actions .button {
@@ -533,16 +523,24 @@ img {
     border-radius: 4px;
 }
 
-.screenshot-media {
-    place-items: center;
-    padding: 10px;
-    background: #e5ebe3;
+.media-caption {
+    position: absolute;
+    inset: auto auto 8px 8px;
+    padding: 3px 6px;
+    border-radius: 2px;
+    background: var(--paper);
+    color: var(--muted);
+    font: 0.66rem/1.35 var(--mono);
 }
 
-.screenshot-media img {
-    width: 100%;
+.glicotrack-media {
+    place-items: center;
+    background: #e5e9e1;
+}
+
+.glicotrack-media img {
+    width: min(48%, 11rem);
     height: auto;
-    border-radius: 3px;
 }
 
 .prototype-media {
@@ -556,6 +554,17 @@ img {
     height: 100%;
     object-fit: cover;
     object-position: center 38%;
+}
+
+.biolance-media {
+    place-items: center;
+    background: #e5ebdf;
+}
+
+.biolance-media img {
+    width: 85%;
+    height: auto;
+    border-radius: 3px;
 }
 
 .project-copy {
@@ -616,39 +625,6 @@ img {
 .skills-grid {
     display: grid;
     gap: clamp(20px, 3.2vw, 36px);
-}
-
-.skill-highlights {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
-    gap: 16px;
-    margin: 0 0 32px;
-    padding: 0;
-    list-style: none;
-}
-
-.skill-highlights li {
-    padding: 16px;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    background: #f3eae3;
-}
-
-.skill-highlights h3 {
-    margin-bottom: 8px;
-    font-size: 1.2rem;
-}
-
-.skill-highlights p {
-    font-size: 0.9rem;
-}
-
-.skill-highlights a {
-    display: block;
-    width: fit-content;
-    margin-top: 8px;
-    color: var(--accent);
-    font-weight: 650;
 }
 
 .skill-group {
@@ -792,8 +768,16 @@ img {
     aspect-ratio: 2.6;
 }
 
-.case-cover .screenshot-media {
-    aspect-ratio: auto;
+.case-cover .glicotrack-media img {
+    width: min(32%, 8rem);
+}
+
+.case-cover .biolance-media {
+    aspect-ratio: 3;
+}
+
+.case-cover .biolance-media img {
+    max-width: 24rem;
 }
 
 .case-cover .prototype-media {
@@ -914,58 +898,6 @@ img {
     height: 100%;
     min-height: 0;
     object-fit: contain;
-}
-
-.case-gallery .case-grid-featured {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: none;
-    gap: 22px;
-}
-
-.case-grid-featured .case-figure {
-    display: grid;
-    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-    align-items: center;
-    gap: 10px 20px;
-}
-
-.case-gallery .case-grid-featured .case-figure a {
-    display: block;
-    aspect-ratio: auto;
-    padding: 0;
-}
-
-.case-gallery .case-grid-featured .case-figure img {
-    height: auto;
-}
-
-.case-grid-featured figcaption {
-    margin-top: 0;
-    font-size: 0.95rem;
-}
-
-.case-grid-featured figcaption strong {
-    display: block;
-    margin-bottom: 4px;
-    color: var(--ink);
-}
-
-.case-gallery-more {
-    margin-top: 24px;
-    padding-top: 10px;
-    border-top: 1px solid var(--line);
-}
-
-.case-gallery-more summary {
-    width: fit-content;
-    padding-block: 8px;
-    color: var(--accent);
-    font-weight: 650;
-    cursor: pointer;
-}
-
-.case-gallery-more[open] summary {
-    margin-bottom: 16px;
 }
 
 .case-study + .site-footer {
@@ -1127,12 +1059,12 @@ img {
     }
 
     .signal-panel {
-        width: min(100%, 21rem);
+        width: min(100%, 28rem);
         justify-self: center;
     }
 
     .signal-plot {
-        aspect-ratio: 2.8;
+        aspect-ratio: 1.7;
     }
 
     .signal-rings {
@@ -1141,10 +1073,6 @@ img {
 
     .timeline-section {
         gap: 4px;
-    }
-
-    .case-grid-featured .case-figure {
-        grid-template-columns: minmax(0, 1fr);
     }
 }
 
@@ -1156,6 +1084,10 @@ img {
     .case-grid,
     .case-findings {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .case-grid {
+        max-width: 18rem;
     }
 
     .case-nav .wordmark {
