@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf7f2">
+    <meta name="description" content="An Arduino Uno and AD8232 prototype for real-time ECG display on an OLED, with experimental test results.">
+    <title>ECG Signal Display on OLED | Joana Gomes</title>
+    <link rel="stylesheet" href="../css/portfolio.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="case-header">
+        <nav class="shell case-nav" aria-label="Primary">
+            <a class="wordmark" href="../index.html">
+                <img class="profile-photo" src="../assets/images/foto_perfil.jpeg" width="1600" height="1600" alt="">
+                Joana Gomes
+            </a>
+            <a class="case-back" href="../index.html#projects"><span aria-hidden="true">&larr;</span> All projects</a>
+        </nav>
+    </header>
+
+    <main class="shell case-study" id="main-content" tabindex="-1">
+        <header class="case-heading">
+            <p class="eyebrow">Biomedical instrumentation · Erasmus+ · December 2025</p>
+            <h1>ECG Signal Display on OLED</h1>
+            <p class="case-summary">An Arduino-based prototype that acquires an ECG signal and displays the waveform alongside an estimated heart rate in real time.</p>
+            <ul class="project-stack" role="list" aria-label="Technologies and tools">
+                <li>Arduino Uno</li>
+                <li>AD8232 ECG sensor</li>
+                <li>ECG electrodes</li>
+                <li>OLED</li>
+            </ul>
+        </header>
+
+        <figure class="case-cover">
+            <div class="project-media prototype-media">
+                <img src="../assets/images/ecg-signal-display/prototype.jpg" width="768" height="1024"
+                    alt="ECG electrodes connected to an AD8232 module, an Arduino Uno and a breadboard-mounted OLED display">
+            </div>
+            <figcaption>The assembled ECG prototype on the workbench.</figcaption>
+        </figure>
+
+        <section class="case-section" aria-labelledby="context-title">
+            <h2 id="context-title">Project context</h2>
+            <p>I worked on this project for the Electronic Circuits and Data Transmission in Medical Equipment course. I wanted to see how a low-cost microcontroller could capture and display an ECG signal in real time.</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="implementation-title">
+            <h2 id="implementation-title">How it works</h2>
+            <ul>
+                <li>The AD8232 amplifies and filters the signal from the ECG electrodes.</li>
+                <li>The Arduino Uno samples the module’s analogue output at fixed intervals.</li>
+                <li>The algorithm uses an amplitude threshold and a minimum interval between detections to identify candidate beats. It estimates beats per minute (BPM) from the time between successive detected peaks.</li>
+                <li>The OLED shows the sampled waveform and estimated BPM in real time.</li>
+            </ul>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcome-title">
+            <h2 id="outcome-title">Test results</h2>
+            <div>
+                <p>The prototype displayed the waveform and BPM estimates in real time. The recorded signal was noisy and irregular, so the P waves, QRS complexes and T waves could not be identified, and the BPM estimates were inconsistent. We suspected faulty electrode leads were contributing to the noise.</p>
+                <figure class="case-figure">
+                    <a href="../assets/images/ecg-signal-display/test-waveform.png" aria-label="View full-size signal plot from testing">
+                        <img src="../assets/images/ecg-signal-display/test-waveform.png" width="1120" height="594"
+                            alt="Serial Plotter trace with irregular fluctuations and one broad peak" loading="lazy">
+                    </a>
+                    <figcaption>A sample of the signal captured during testing, shown in the Arduino Serial Plotter.</figcaption>
+                </figure>
+                <figure class="case-figure case-video">
+                    <video controls playsinline preload="metadata" width="480" height="848"
+                        poster="../assets/images/ecg-signal-display/prototype-test-poster.jpg"
+                        aria-label="ECG prototype test video">
+                        <source src="../assets/videos/ecg-signal-display/prototype-test.mp4" type="video/mp4">
+                        <a href="../assets/videos/ecg-signal-display/prototype-test.mp4">Open the prototype test video (MP4)</a>
+                    </video>
+                    <figcaption>The test recording shows the electrodes, the OLED readout and the live trace in the Arduino Serial Plotter.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="shell site-footer">
+        <p>© 2026 Joana Gomes</p>
+        <a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf7f2">
+    <meta name="description" content="A Python signal processing project that classifies audio clips as silence, speech or music using RMS amplitude, zero-crossing rate and spectral centroid.">
+    <title>Speech Detection in a Signal | Joana Gomes</title>
+    <link rel="stylesheet" href="../css/portfolio.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="case-header">
+        <nav class="shell case-nav" aria-label="Primary">
+            <a class="wordmark" href="../index.html">
+                <img class="profile-photo" src="../assets/images/foto_perfil.jpeg" width="1600" height="1600" alt="">
+                Joana Gomes
+            </a>
+            <a class="case-back" href="../index.html#projects"><span aria-hidden="true">&larr;</span> All projects</a>
+        </nav>
+    </header>
+
+    <main class="shell case-study" id="main-content" tabindex="-1">
+        <header class="case-heading">
+            <p class="eyebrow">Signal processing · Erasmus+ · December 2025</p>
+            <h1>Speech Detection in a Signal</h1>
+            <p class="case-summary">A Python program that uses amplitude and frequency features to classify audio clips as silence, speech or music.</p>
+            <ul class="project-stack" role="list" aria-label="Technologies and tools">
+                <li>Python</li>
+                <li>librosa</li>
+                <li>NumPy</li>
+                <li>Matplotlib</li>
+            </ul>
+        </header>
+
+        <figure class="case-cover">
+            <div class="project-media speech-media">
+                <img src="../assets/images/speech-detection/speech-waveform.png" width="579" height="453"
+                    alt="Speech amplitude over time with several bursts separated by quiet intervals">
+            </div>
+            <figcaption>Time-domain waveform of the speech clip used in testing.</figcaption>
+        </figure>
+
+        <section class="case-section" aria-labelledby="context-title">
+            <h2 id="context-title">Project context</h2>
+            <p>I worked on this project for the Signal Processing course. I wanted to see whether a small set of acoustic features could distinguish a speech recording from silence and music.</p>
+        </section>
+
+        <section class="case-section" aria-labelledby="implementation-title">
+            <h2 id="implementation-title">How it works</h2>
+            <ol>
+                <li>Load each WAV file with librosa, convert it to mono and keep the original sampling rate.</li>
+                <li>Inspect the waveform in the time domain and use the fast Fourier transform (FFT) to inspect its frequency content.</li>
+                <li>Split the signal into overlapping frames and measure root-mean-square (RMS) amplitude, zero-crossing rate (ZCR) and spectral centroid in each frame.</li>
+                <li>Average those features across the clip and apply fixed thresholds to assign a single label. Very low RMS amplitude indicates silence. For the other clips, RMS amplitude, ZCR and spectral centroid are used to distinguish speech from music.</li>
+            </ol>
+        </section>
+
+        <section class="case-section" aria-labelledby="outcome-title">
+            <h2 id="outcome-title">Test results</h2>
+            <div>
+                <p>The classifier correctly labelled the three test clips. The silence clip had the lowest RMS amplitude, and the speech clip had a higher ZCR and spectral centroid than the piano clip. These tests used one clip per class, so performance on noisy recordings or clips containing mixed sounds remains unverified.</p>
+                <table class="case-data">
+                    <caption>Mean features for each test clip</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Clip</th>
+                            <th scope="col">RMS amplitude</th>
+                            <th scope="col">ZCR</th>
+                            <th scope="col">Spectral centroid (Hz)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Silence</th>
+                            <td>0.0008</td>
+                            <td>0.0543</td>
+                            <td>3,386.64</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Speech</th>
+                            <td>0.0730</td>
+                            <td>0.2692</td>
+                            <td>6,845.65</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Piano</th>
+                            <td>0.0161</td>
+                            <td>0.1906</td>
+                            <td>960.01</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section case-gallery" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <h2 id="gallery-title">Frequency analysis</h2>
+                <p>The FFT plots show the first 2,500 Hz of each spectrum on separate amplitude scales.</p>
+            </div>
+            <div class="case-grid">
+                <figure class="case-figure">
+                    <a href="../assets/images/speech-detection/speech-spectrum.png" aria-label="View full-size speech spectrum">
+                        <img src="../assets/images/speech-detection/speech-spectrum.png" width="598" height="453"
+                            alt="Speech spectrum with a broad band of higher amplitudes below 600 Hz" loading="lazy">
+                    </a>
+                    <figcaption>FFT of the speech clip.</figcaption>
+                </figure>
+                <figure class="case-figure">
+                    <a href="../assets/images/speech-detection/piano-spectrum.png" aria-label="View full-size piano spectrum">
+                        <img src="../assets/images/speech-detection/piano-spectrum.png" width="589" height="453"
+                            alt="Piano spectrum with distinct narrow peaks at several frequencies" loading="lazy">
+                    </a>
+                    <figcaption>FFT of the piano clip.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="shell site-footer">
+        <p>© 2026 Joana Gomes</p>
+        <a href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>
